@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test PDF Generation</title>
+    <script>
+      async function testPDFGeneration() {
+        try {
+          console.log("Testing PDF generation...");
+
+          // Simulace dat z API
+          const companySettings = {
+            companyName: "Testovací firma s.r.o.",
+            companyAddress: "Testovací ulice 123, 120 00 Praha",
+            companyPhone: "+420 123 456 789",
+            companyEmail: "info@testfirma.cz",
+          };
+
+          const quoteData = {
+            title: "Testovací nabídka",
+            customerName: "Test zákazník",
+            customerAddress: "Testovací adresa 456",
+            items: [
+              {
+                customName: "CYKY-J 3x1.5",
+                description: "Instalační kabel 3x1.5 Cu, PVC – pevná instalace",
+                quantity: 3,
+                unitPrice: 19,
+                totalPrice: 57,
+              },
+            ],
+            totalAmount: 57,
+            createdAt: new Date().toISOString(),
+          };
+
+          console.log("Company settings:", companySettings);
+          console.log("Quote data:", quoteData);
+
+          const html = `
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cenová nabídka - ${quoteData.title}</title>
+    <style>
+        @page { size: A4; margin: 2cm; }
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .header { text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px; }
+        .company-info h1 { margin: 0 0 10px 0; font-size: 1.8em; }
+        .company-info p { margin: 5px 0; color: #666; }
+        .contact-row { display: flex; justify-content: center; gap: 30px; margin: 5px 0; }
+        .contact-row span { color: #666; font-size: 0.9em; }
+        .customer-info { margin-bottom: 30px; }
+        .quote-table { width: 100%; border-collapse: collapse; margin-bottom: 30px; }
+        .quote-table th, .quote-table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        .quote-table th { background-color: #f5f5f5; font-weight: bold; }
+        .quote-table .price { text-align: right; }
+        .total { font-size: 1.2em; font-weight: bold; text-align: right; margin-top: 20px; }
+        .footer { margin-top: 40px; text-align: center; font-size: 0.9em; color: #666; }
+        @media print { body { margin: 0; } }
+    </style>
+</head>
+<body>
+    <div class="header">
+        ${
+          companySettings && companySettings.companyName
+            ? `
+        <div class="company-info">
+            <h1>${companySettings.companyName}</h1>
+            ${
+              companySettings.companyAddress
+                ? `<p>${companySettings.companyAddress}</p>`
+                : ""
+            }
+            <div class="contact-row">
+                ${
+                  companySettings.companyPhone
+                    ? `<span>Tel: ${companySettings.companyPhone}</span>`
+                    : ""
+                }
+                ${
+                  companySettings.companyEmail
+                    ? `<span>E-mail: ${companySettings.companyEmail}</span>`
+                    : ""
+                }
+            </div>
+        </div>
+        <hr style="margin: 20px 0;">
+        `
+            : `
+        <div class="company-info">
+            <h1>Vaše firma</h1>
+            <p>Nastavte údaje firmy v sekci Nastavení</p>
+        </div>
+        <hr style="margin: 20px 0;">
+        `
+        }
+        <h1>CENOVÁ NABÍDKA</h1>
+        <h2>${quoteData.title}</h2>
+    </div>
+    
+    <div class="customer-info">
+        <p><strong>Zákazník:</strong> ${quoteData.customerName}</p>
+        ${
+          quoteData.customerAddress
+            ? `<p><strong>Adresa:</strong> ${quoteData.customerAddress}</p>`
+            : ""
+        }
+        <p><strong>Datum vytvoření:</strong> ${new Date(
+          quoteData.createdAt
+        ).toLocaleDateString("cs-CZ")}</p>
+    </div>
+    
+    <table class="quote-table">
+        <thead>
+            <tr>
+                <th>Položka</th>
+                <th>Popis</th>
+                <th>Množství</th>
+                <th class="price">Jednotková cena</th>
+                <th class="price">Celková cena</th>
+            </tr>
+        </thead>
+        <tbody>
+            ${quoteData.items
+              .map(
+                (item) => `
+                <tr>
+                    <td>${item.customName}</td>
+                    <td>${item.description || ""}</td>
+                    <td>${item.quantity}</td>
+                    <td class="price">${item.unitPrice.toLocaleString(
+                      "cs-CZ"
+                    )} Kč</td>
+                    <td class="price">${item.totalPrice.toLocaleString(
+                      "cs-CZ"
+                    )} Kč</td>
+                </tr>
+            `
+              )
+              .join("")}
+        </tbody>
+    </table>
+    
+    <div class="total">
+        <p>CELKOVÁ CENA: ${quoteData.totalAmount.toLocaleString("cs-CZ")} Kč</p>
+    </div>
+    
+    <div class="footer">
+        <p>Tato nabídka byla vygenerována dne ${new Date().toLocaleDateString(
+          "cs-CZ"
+        )}</p>
+    </div>
+</body>
+</html>`;
+
+          console.log("Generated HTML length:", html.length);
+          console.log(
+            "HTML contains company name:",
+            html.includes(companySettings.companyName)
+          );
+
+          // Otevřít v novém okně pro preview
+          const printWindow = window.open("", "_blank");
+          if (printWindow) {
+            printWindow.document.write(html);
+            printWindow.document.close();
+            console.log("PDF preview opened successfully");
+          } else {
+            console.error("Failed to open print window");
+          }
+        } catch (error) {
+          console.error("Error in test:", error);
+        }
+      }
+
+      window.onload = function () {
+        document.getElementById("testBtn").onclick = testPDFGeneration;
+      };
+    </script>
+  </head>
+  <body>
+    <h1>Test PDF Generation</h1>
+    <p>Klikněte na tlačítko pro otestování generování PDF s hlavičkou firmy:</p>
+    <button id="testBtn">Test PDF Generation</button>
+    <p>Otevřte Developer Console (F12) pro zobrazení debug informací.</p>
+  </body>
+</html>

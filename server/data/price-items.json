@@ -1,0 +1,1706 @@
+[
+  {
+    "id": "1",
+    "name": "CYKY-J 3x1.5",
+    "description": "Instalační kabel 3x1.5 Cu, PVC – pevná instalace",
+    "price": 19,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "2",
+    "name": "CYKY-J 3x2.5",
+    "description": "Instalační kabel 3x2.5 Cu, PVC – pevná instalace",
+    "price": 29,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "3",
+    "name": "CYKY-J 5x1.5",
+    "description": "Instalační kabel 5x1.5 Cu, PVC – pevná instalace",
+    "price": 35,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "4",
+    "name": "CYKY-J 5x2.5",
+    "description": "Instalační kabel 5x2.5 Cu, PVC – pevná instalace",
+    "price": 49,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "5",
+    "name": "CYKY-J 5x4",
+    "description": "Instalační kabel 5x4 Cu, PVC – pevná instalace",
+    "price": 95,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "6",
+    "name": "CYKY-J 5x6",
+    "description": "Instalační kabel 5x6 Cu, PVC – pevná instalace",
+    "price": 135,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "7",
+    "name": "CYKY-J 4x10",
+    "description": "Instalační kabel 4x10 Cu, PVC – pevná instalace",
+    "price": 170,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "8",
+    "name": "CYKY-J 5x10",
+    "description": "Instalační kabel 5x10 Cu, PVC – pevná instalace",
+    "price": 210,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "9",
+    "name": "CYA 1 mm²",
+    "description": "Jednožilový vodič Cu 1 mm², barva dle potřeby",
+    "price": 8,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "10",
+    "name": "CYA 2 mm²",
+    "description": "Jednožilový vodič Cu 2 mm², barva dle potřeby",
+    "price": 12,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "11",
+    "name": "CYA 4 mm²",
+    "description": "Jednožilový vodič Cu 4 mm², barva dle potřeby",
+    "price": 18,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "12",
+    "name": "CYA 6 mm²",
+    "description": "Jednožilový vodič Cu 6 mm², barva dle potřeby",
+    "price": 26,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "13",
+    "name": "CYA 10 mm²",
+    "description": "Jednožilový vodič Cu 10 mm², barva dle potřeby",
+    "price": 45,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "14",
+    "name": "Datový kabel Cat5e UTP",
+    "description": "Ethernet kabel Cat5e UTP, LSZH/PVC dle projektu",
+    "price": 9,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "15",
+    "name": "Datový kabel Cat6 UTP",
+    "description": "Ethernet kabel Cat6 UTP, LSZH/PVC dle projektu",
+    "price": 12,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "16",
+    "name": "Datový kabel Cat6 FTP",
+    "description": "Ethernet kabel Cat6 FTP, LSZH/PVC dle projektu",
+    "price": 16,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "17",
+    "name": "Datový kabel Cat6A UTP",
+    "description": "Ethernet kabel Cat6A UTP, LSZH/PVC dle projektu",
+    "price": 18,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "18",
+    "name": "Datový kabel Cat6A FTP",
+    "description": "Ethernet kabel Cat6A FTP, LSZH/PVC dle projektu",
+    "price": 24,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "19",
+    "name": "Koaxiální kabel RG-6",
+    "description": "Koax pro TV/SAT, třída A",
+    "price": 10,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "20",
+    "name": "Plochý kabel pro žaluzie 4x0.75",
+    "description": "Ohebný kabel pro pohony žaluzií/rolet",
+    "price": 22,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "21",
+    "name": "CYKY 3x10",
+    "description": "Silový přívod 3x10 mm², Cu",
+    "price": 95,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "22",
+    "name": "CYKY 3x16",
+    "description": "Silový přívod 3x16 mm², Cu",
+    "price": 145,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "23",
+    "name": "CYKY 5x10",
+    "description": "Silový přívod 5x10 mm², Cu",
+    "price": 165,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "24",
+    "name": "CYKY 5x16",
+    "description": "Silový přívod 5x16 mm², Cu",
+    "price": 260,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "25",
+    "name": "CYKY 5x25",
+    "description": "Silový přívod 5x25 mm², Cu",
+    "price": 420,
+    "category": "Materiál – Kabely a vodiče",
+    "unit": "m"
+  },
+  {
+    "id": "26",
+    "name": "FeZn pásek 30×4",
+    "description": "Uz. pásek FeZn 30×4 mm",
+    "price": 65,
+    "category": "Materiál – Uzemnění a hromosvod",
+    "unit": "m"
+  },
+  {
+    "id": "27",
+    "name": "Zemnící tyč 1.5 m",
+    "description": "Zarážecí tyč FeZn 1.5 m se špicí",
+    "price": 240,
+    "category": "Materiál – Uzemnění a hromosvod",
+    "unit": "ks"
+  },
+  {
+    "id": "28",
+    "name": "Svorka pásku/tyče",
+    "description": "Svorka hromosvodná/konstrukční",
+    "price": 45,
+    "category": "Materiál – Uzemnění a hromosvod",
+    "unit": "ks"
+  },
+  {
+    "id": "29",
+    "name": "Husí krk – chránička 16 mm",
+    "description": "Ohebná chránička 16 mm do zdiva/stropu",
+    "price": 8,
+    "category": "Materiál – Trubky a lišty",
+    "unit": "m"
+  },
+  {
+    "id": "30",
+    "name": "Husí krk – chránička 20 mm",
+    "description": "Ohebná chránička 20 mm do zdiva/stropu",
+    "price": 10,
+    "category": "Materiál – Trubky a lišty",
+    "unit": "m"
+  },
+  {
+    "id": "31",
+    "name": "Husí krk – chránička 25 mm",
+    "description": "Ohebná chránička 25 mm do zdiva/stropu",
+    "price": 14,
+    "category": "Materiál – Trubky a lišty",
+    "unit": "m"
+  },
+  {
+    "id": "32",
+    "name": "Husí krk – chránička 32 mm",
+    "description": "Ohebná chránička 32 mm do zdiva/stropu",
+    "price": 20,
+    "category": "Materiál – Trubky a lišty",
+    "unit": "m"
+  },
+  {
+    "id": "33",
+    "name": "Instalační lišta 20×40",
+    "description": "PVC lišta 20×40 s víkem",
+    "price": 28,
+    "category": "Materiál – Trubky a lišty",
+    "unit": "m"
+  },
+  {
+    "id": "34",
+    "name": "Instalační lišta 40×60",
+    "description": "PVC lišta 40×60 s víkem",
+    "price": 52,
+    "category": "Materiál – Trubky a lišty",
+    "unit": "m"
+  },
+  {
+    "id": "35",
+    "name": "Instalační lišta 60×60",
+    "description": "PVC lišta 60×60 s víkem",
+    "price": 68,
+    "category": "Materiál – Trubky a lišty",
+    "unit": "m"
+  },
+  {
+    "id": "36",
+    "name": "Instalační lišta 100×60",
+    "description": "PVC lišta 100×60 s víkem",
+    "price": 115,
+    "category": "Materiál – Trubky a lišty",
+    "unit": "m"
+  },
+  {
+    "id": "37",
+    "name": "Trubka hladká 20 mm",
+    "description": "TVA/instalační trubka hladká 20 mm",
+    "price": 12,
+    "category": "Materiál – Trubky a lišty",
+    "unit": "m"
+  },
+  {
+    "id": "38",
+    "name": "Trubka hladká 25 mm",
+    "description": "TVA/instalační trubka hladká 25 mm",
+    "price": 16,
+    "category": "Materiál – Trubky a lišty",
+    "unit": "m"
+  },
+  {
+    "id": "39",
+    "name": "Trubka hladká 32 mm",
+    "description": "TVA/instalační trubka hladká 32 mm",
+    "price": 22,
+    "category": "Materiál – Trubky a lišty",
+    "unit": "m"
+  },
+  {
+    "id": "40",
+    "name": "Podlahová lišta s kanály",
+    "description": "Podlahová lišta pro vedení kabelů",
+    "price": 145,
+    "category": "Materiál – Trubky a lišty",
+    "unit": "m"
+  },
+  {
+    "id": "41",
+    "name": "Krabice KU68",
+    "description": "Instalační krabice do zdi Ø68 mm",
+    "price": 16,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "42",
+    "name": "Krabice hluboká KU68D",
+    "description": "Hluboká krabice do zdi Ø68 mm",
+    "price": 24,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "43",
+    "name": "Krabice do dutých stěn KP68",
+    "description": "Krabice do SDK/dutin Ø68 mm",
+    "price": 34,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "44",
+    "name": "Krabice rozbočná 100×100",
+    "description": "Rozbočná krabice do/interiér",
+    "price": 49,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "45",
+    "name": "Zásuvka 230 V jednoduchá",
+    "description": "Modulární přístroj do rámečku, bílá",
+    "price": 145,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "46",
+    "name": "Zásuvka 230 V dvojnásobná",
+    "description": "Modulární přístroj do rámečku, bílá",
+    "price": 230,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "47",
+    "name": "Zásuvka 230 V s clonkami",
+    "description": "Modulární přístroj do rámečku, bílá",
+    "price": 195,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "48",
+    "name": "Vypínač jednopólový (č.1)",
+    "description": "Modulární přístroj do rámečku, bílá",
+    "price": 145,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "49",
+    "name": "Schodišťový přepínač (č.6)",
+    "description": "Modulární přístroj do rámečku, bílá",
+    "price": 165,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "50",
+    "name": "Křížový přepínač (č.7)",
+    "description": "Modulární přístroj do rámečku, bílá",
+    "price": 185,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "51",
+    "name": "Stmívač elektronický",
+    "description": "Modulární přístroj do rámečku, bílá",
+    "price": 890,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "52",
+    "name": "Rámeček 1-násobný",
+    "description": "Designový rámeček kompatibilní s moduly",
+    "price": 60,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "53",
+    "name": "Rámeček 2-násobný",
+    "description": "Designový rámeček kompatibilní s moduly",
+    "price": 95,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "54",
+    "name": "Rámeček 3-násobný",
+    "description": "Designový rámeček kompatibilní s moduly",
+    "price": 135,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "55",
+    "name": "Rámeček 4-násobný",
+    "description": "Designový rámeček kompatibilní s moduly",
+    "price": 175,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "56",
+    "name": "Rámeček 5-násobný",
+    "description": "Designový rámeček kompatibilní s moduly",
+    "price": 210,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "57",
+    "name": "Datová zásuvka RJ45, Cat6",
+    "description": "Zásuvka s keystone, Cat6",
+    "price": 295,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "58",
+    "name": "TV zásuvka průběžná",
+    "description": "TV zásuvka pro koaxiál",
+    "price": 220,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "59",
+    "name": "TV zásuvka koncová",
+    "description": "TV zásuvka pro koaxiál – koncová",
+    "price": 235,
+    "category": "Materiál – Zásuvky a vypínače",
+    "unit": "ks"
+  },
+  {
+    "id": "60",
+    "name": "Jistič B6",
+    "description": "MCB B 6 A, 1P, 6 kA",
+    "price": 110,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "61",
+    "name": "Jistič B10",
+    "description": "MCB B 10 A, 1P, 6 kA",
+    "price": 120,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "62",
+    "name": "Jistič B13",
+    "description": "MCB B 13 A, 1P, 6 kA",
+    "price": 120,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "63",
+    "name": "Jistič B16",
+    "description": "MCB B 16 A, 1P, 6 kA",
+    "price": 120,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "64",
+    "name": "Jistič B20",
+    "description": "MCB B 20 A, 1P, 6 kA",
+    "price": 130,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "65",
+    "name": "Jistič B25",
+    "description": "MCB B 25 A, 1P, 6 kA",
+    "price": 130,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "66",
+    "name": "Jistič B32",
+    "description": "MCB B 32 A, 1P, 6 kA",
+    "price": 140,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "67",
+    "name": "Jistič B40",
+    "description": "MCB B 40 A, 1P, 6 kA",
+    "price": 150,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "68",
+    "name": "Jistič C6",
+    "description": "MCB C 6 A, 1P, 6 kA",
+    "price": 125,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "69",
+    "name": "Jistič C10",
+    "description": "MCB C 10 A, 1P, 6 kA",
+    "price": 135,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "70",
+    "name": "Jistič C13",
+    "description": "MCB C 13 A, 1P, 6 kA",
+    "price": 135,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "71",
+    "name": "Jistič C16",
+    "description": "MCB C 16 A, 1P, 6 kA",
+    "price": 135,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "72",
+    "name": "Jistič C20",
+    "description": "MCB C 20 A, 1P, 6 kA",
+    "price": 145,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "73",
+    "name": "Jistič C25",
+    "description": "MCB C 25 A, 1P, 6 kA",
+    "price": 145,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "74",
+    "name": "Jistič C32",
+    "description": "MCB C 32 A, 1P, 6 kA",
+    "price": 155,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "75",
+    "name": "Jistič C40",
+    "description": "MCB C 40 A, 1P, 6 kA",
+    "price": 165,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "76",
+    "name": "Proudový chránič 2P 25 A / 30 mA",
+    "description": "RCD 30 mA AC/A dle specifikace",
+    "price": 620,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "77",
+    "name": "Proudový chránič 2P 40 A / 30 mA",
+    "description": "RCD 30 mA AC/A dle specifikace",
+    "price": 690,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "78",
+    "name": "Proudový chránič 2P 63 A / 30 mA",
+    "description": "RCD 30 mA AC/A dle specifikace",
+    "price": 820,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "79",
+    "name": "Proudový chránič 4P 40 A / 30 mA",
+    "description": "RCD 30 mA AC/A dle specifikace",
+    "price": 980,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "80",
+    "name": "Proudový chránič 4P 63 A / 30 mA",
+    "description": "RCD 30 mA AC/A dle specifikace",
+    "price": 1150,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "81",
+    "name": "Kombinovaný chráničojistič 1P+N 10 A / 30 mA",
+    "description": "RCBO kompaktní, 1 modul",
+    "price": 730,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "82",
+    "name": "Kombinovaný chráničojistič 1P+N 16 A / 30 mA",
+    "description": "RCBO kompaktní, 1 modul",
+    "price": 730,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "83",
+    "name": "Kombinovaný chráničojistič 1P+N 20 A / 30 mA",
+    "description": "RCBO kompaktní, 1 modul",
+    "price": 770,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "84",
+    "name": "Kombinovaný chráničojistič 1P+N 25 A / 30 mA",
+    "description": "RCBO kompaktní, 1 modul",
+    "price": 770,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "85",
+    "name": "Přepěťová ochrana T2 1F",
+    "description": "SPD typ 2, 1-fázová",
+    "price": 1450,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "86",
+    "name": "Přepěťová ochrana T2 3F",
+    "description": "SPD typ 2, 3-fázová",
+    "price": 2250,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "87",
+    "name": "Rozvaděč zapuštěný 12M",
+    "description": "Plastový modulový rozvaděč s DIN lištami",
+    "price": 890,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "88",
+    "name": "Rozvaděč zapuštěný 24M",
+    "description": "Plastový modulový rozvaděč s DIN lištami",
+    "price": 1190,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "89",
+    "name": "Rozvaděč zapuštěný 36M",
+    "description": "Plastový modulový rozvaděč s DIN lištami",
+    "price": 1590,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "90",
+    "name": "Rozvaděč zapuštěný 54M",
+    "description": "Plastový modulový rozvaděč s DIN lištami",
+    "price": 2190,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "91",
+    "name": "Rozvaděč nástěnný 12M",
+    "description": "Kovový/nástěnný modulový rozvaděč",
+    "price": 980,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "92",
+    "name": "Rozvaděč nástěnný 24M",
+    "description": "Kovový/nástěnný modulový rozvaděč",
+    "price": 1290,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "93",
+    "name": "Rozvaděč nástěnný 36M",
+    "description": "Kovový/nástěnný modulový rozvaděč",
+    "price": 1690,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "94",
+    "name": "Rozvaděč nástěnný 54M",
+    "description": "Kovový/nástěnný modulový rozvaděč",
+    "price": 2290,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "95",
+    "name": "DIN lišta 35 mm – 1 m",
+    "description": "Montážní lišta do rozvaděče",
+    "price": 65,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "m"
+  },
+  {
+    "id": "96",
+    "name": "Svorkovnice N/PE sada",
+    "description": "Sada svorek do rozvaděče",
+    "price": 145,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "97",
+    "name": "Štítek rozvaděče",
+    "description": "Identifikační štítek + značení obvodů",
+    "price": 85,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "98",
+    "name": "LED panel 600×600, 40 W",
+    "description": "Vestavný panel, neutrální bílá",
+    "price": 890,
+    "category": "Materiál – Osvětlení a senzory",
+    "unit": "ks"
+  },
+  {
+    "id": "99",
+    "name": "LED downlight 12 W",
+    "description": "Zápustné svítidlo Ø90–110 mm",
+    "price": 290,
+    "category": "Materiál – Osvětlení a senzory",
+    "unit": "ks"
+  },
+  {
+    "id": "100",
+    "name": "LED žárovka E27 9 W",
+    "description": "Náhrada 60 W",
+    "price": 69,
+    "category": "Materiál – Osvětlení a senzory",
+    "unit": "ks"
+  },
+  {
+    "id": "101",
+    "name": "Nouzové svítidlo 2 h",
+    "description": "Autonomní nouzové svítidlo",
+    "price": 990,
+    "category": "Materiál – Osvětlení a senzory",
+    "unit": "ks"
+  },
+  {
+    "id": "102",
+    "name": "Snímač pohybu PIR 120°",
+    "description": "Snímač pohybu pro osvětlení",
+    "price": 360,
+    "category": "Materiál – Osvětlení a senzory",
+    "unit": "ks"
+  },
+  {
+    "id": "103",
+    "name": "Senzor stmívací (soumrak)",
+    "description": "Soumrakový spínač",
+    "price": 420,
+    "category": "Materiál – Osvětlení a senzory",
+    "unit": "ks"
+  },
+  {
+    "id": "104",
+    "name": "WAGO svorka 2x",
+    "description": "Pružinová svorka",
+    "price": 5,
+    "category": "Materiál – Konektory a drobný materiál",
+    "unit": "ks"
+  },
+  {
+    "id": "105",
+    "name": "WAGO svorka 3x",
+    "description": "Pružinová svorka",
+    "price": 6,
+    "category": "Materiál – Konektory a drobný materiál",
+    "unit": "ks"
+  },
+  {
+    "id": "106",
+    "name": "WAGO svorka 5x",
+    "description": "Pružinová svorka",
+    "price": 8,
+    "category": "Materiál – Konektory a drobný materiál",
+    "unit": "ks"
+  },
+  {
+    "id": "107",
+    "name": "WAGO COMPACT 221 (3x)",
+    "description": "Pružinová svorka",
+    "price": 10,
+    "category": "Materiál – Konektory a drobný materiál",
+    "unit": "ks"
+  },
+  {
+    "id": "108",
+    "name": "Lustr svorka",
+    "description": "Dvou/třípólová svorka",
+    "price": 4,
+    "category": "Materiál – Konektory a drobný materiál",
+    "unit": "ks"
+  },
+  {
+    "id": "109",
+    "name": "Vstupka/kabelová průchodka M16",
+    "description": "Plastová průchodka do rozvaděče/krabice",
+    "price": 16,
+    "category": "Materiál – Konektory a drobný materiál",
+    "unit": "ks"
+  },
+  {
+    "id": "110",
+    "name": "Vstupka/kabelová průchodka M20",
+    "description": "Plastová průchodka do rozvaděče/krabice",
+    "price": 18,
+    "category": "Materiál – Konektory a drobný materiál",
+    "unit": "ks"
+  },
+  {
+    "id": "111",
+    "name": "Vstupka/kabelová průchodka M25",
+    "description": "Plastová průchodka do rozvaděče/krabice",
+    "price": 22,
+    "category": "Materiál – Konektory a drobný materiál",
+    "unit": "ks"
+  },
+  {
+    "id": "112",
+    "name": "Vstupka/kabelová průchodka M32",
+    "description": "Plastová průchodka do rozvaděče/krabice",
+    "price": 28,
+    "category": "Materiál – Konektory a drobný materiál",
+    "unit": "ks"
+  },
+  {
+    "id": "113",
+    "name": "Stahovací páska 200 mm",
+    "description": "Nylonová, UV odolná",
+    "price": 1,
+    "category": "Materiál – Konektory a drobný materiál",
+    "unit": "ks"
+  },
+  {
+    "id": "114",
+    "name": "Hmoždinka 6 mm",
+    "description": "Univerzální hmoždinka do zdiva",
+    "price": 1,
+    "category": "Materiál – Konektory a drobný materiál",
+    "unit": "ks"
+  },
+  {
+    "id": "115",
+    "name": "Šroub vrut 4×40",
+    "description": "Zápustná hlava, pozink",
+    "price": 1,
+    "category": "Materiál – Konektory a drobný materiál",
+    "unit": "ks"
+  },
+  {
+    "id": "116",
+    "name": "Tahání kabelu v liště",
+    "description": "Zatažení a fixace kabelu v liště",
+    "price": 15,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "117",
+    "name": "Tahání kabelu v chráničce",
+    "description": "Zatažení a fixace kabelu v chráničce",
+    "price": 22,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "118",
+    "name": "Tahání kabelu volně na roštu",
+    "description": "Zatažení a fixace kabelu volně na roštu",
+    "price": 18,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "119",
+    "name": "Montáž instalační lišty 20×40",
+    "description": "Uchycení, kotvení, začištění – bez materiálu",
+    "price": 45,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "120",
+    "name": "Montáž instalační lišty 40×60",
+    "description": "Uchycení, kotvení, začištění – bez materiálu",
+    "price": 65,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "121",
+    "name": "Montáž instalační lišty 60×60",
+    "description": "Uchycení, kotvení, začištění – bez materiálu",
+    "price": 85,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "122",
+    "name": "Montáž instalační lišty 100×60",
+    "description": "Uchycení, kotvení, začištění – bez materiálu",
+    "price": 130,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "123",
+    "name": "Montáž chráničky 16 mm",
+    "description": "Pokládka/upevnění chráničky 16 mm",
+    "price": 28,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "124",
+    "name": "Montáž chráničky 20 mm",
+    "description": "Pokládka/upevnění chráničky 20 mm",
+    "price": 32,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "125",
+    "name": "Montáž chráničky 25 mm",
+    "description": "Pokládka/upevnění chráničky 25 mm",
+    "price": 38,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "126",
+    "name": "Montáž chráničky 32 mm",
+    "description": "Pokládka/upevnění chráničky 32 mm",
+    "price": 52,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "127",
+    "name": "Vyvrtání otvoru pro krabici Ø68",
+    "description": "Korunkové vrtání do zdiva/SDK",
+    "price": 85,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "otvor"
+  },
+  {
+    "id": "128",
+    "name": "Sekání drážky – zdivo",
+    "description": "Jednotná trasa, 1–2 kabely",
+    "price": 120,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "129",
+    "name": "Zapravení drážky",
+    "description": "Hrubá omítka + štuk",
+    "price": 95,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "130",
+    "name": "Montáž zásuvky 230 V",
+    "description": "Osazení krabice, zapojení, měření, štítek",
+    "price": 180,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "131",
+    "name": "Montáž dvojzásuvky 230 V",
+    "description": "Osazení krabice, zapojení, měření, štítek",
+    "price": 220,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "132",
+    "name": "Montáž vypínače (č.1/6/7)",
+    "description": "Osazení krabice, zapojení, měření, štítek",
+    "price": 180,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "133",
+    "name": "Zakončení RJ45 (keystone) – 1 strana",
+    "description": "Krimp/zasvaknutí + test",
+    "price": 150,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "strana"
+  },
+  {
+    "id": "134",
+    "name": "Zakončení RJ45 – patch panel",
+    "description": "Osazení panelu + popis",
+    "price": 190,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "port"
+  },
+  {
+    "id": "135",
+    "name": "Montáž TV zásuvky",
+    "description": "Osazení a zakončení koaxiálu",
+    "price": 180,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "136",
+    "name": "Montáž svítidla malé do 15 W",
+    "description": "Uchycení, zapojení, test",
+    "price": 180,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "137",
+    "name": "Montáž svítidla střední 16–40 W",
+    "description": "Uchycení, zapojení, test",
+    "price": 260,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "138",
+    "name": "Montáž svítidla velké nad 40 W",
+    "description": "Uchycení, zapojení, test",
+    "price": 390,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "139",
+    "name": "Montáž nouzového svítidla",
+    "description": "Instalace + kontrola nabíjení",
+    "price": 320,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "140",
+    "name": "Montáž snímače pohybu",
+    "description": "Uchycení, zapojení, nastavení",
+    "price": 240,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "141",
+    "name": "Montáž a osazení rozvaděče 12M",
+    "description": "Uchycení, lišty, svorky, propojky",
+    "price": 890,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "142",
+    "name": "Montáž a osazení rozvaděče 24M",
+    "description": "Uchycení, lišty, svorky, propojky",
+    "price": 1190,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "143",
+    "name": "Montáž a osazení rozvaděče 36M",
+    "description": "Uchycení, lišty, svorky, propojky",
+    "price": 1590,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "144",
+    "name": "Montáž a osazení rozvaděče 54M",
+    "description": "Uchycení, lišty, svorky, propojky",
+    "price": 2190,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "145",
+    "name": "Zapojení a popis okruhů v rozvaděči",
+    "description": "Popis, štítkování, dokumentace",
+    "price": 420,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "rozvaděč"
+  },
+  {
+    "id": "146",
+    "name": "Montáž a zapojení SPD",
+    "description": "Včetně zkoušky zapojení",
+    "price": 380,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "147",
+    "name": "Montáž proudového chrániče",
+    "description": "Osazení RCD/RCBO a test",
+    "price": 320,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "148",
+    "name": "Měření impedance smyčky",
+    "description": "Měření Zs jednoho obvodu",
+    "price": 180,
+    "category": "Práce – Měření a revize",
+    "unit": "okruh"
+  },
+  {
+    "id": "149",
+    "name": "Měření izolačního stavu",
+    "description": "Megmet 500 V, jeden okruh",
+    "price": 160,
+    "category": "Práce – Měření a revize",
+    "unit": "okruh"
+  },
+  {
+    "id": "150",
+    "name": "Test RCD 30 mA",
+    "description": "Měření vybavovacího proudu/času",
+    "price": 150,
+    "category": "Práce – Měření a revize",
+    "unit": "ks"
+  },
+  {
+    "id": "151",
+    "name": "Termovize rozvaděče",
+    "description": "Kontrolní snímek rozvaděče",
+    "price": 390,
+    "category": "Práce – Měření a revize",
+    "unit": "rozvaděč"
+  },
+  {
+    "id": "152",
+    "name": "Výchozí revizní zpráva bytu",
+    "description": "Do 30 okruhů",
+    "price": 2500,
+    "category": "Práce – Měření a revize",
+    "unit": "zakázka"
+  },
+  {
+    "id": "153",
+    "name": "Průběžná revize (RD/byt)",
+    "description": "Periodická, do 30 okruhů",
+    "price": 1900,
+    "category": "Práce – Měření a revize",
+    "unit": "zakázka"
+  },
+  {
+    "id": "154",
+    "name": "Montáž chytrého relé (např. modul do vypínače)",
+    "description": "Instalace, zapojení, základní konfigurace",
+    "price": 420,
+    "category": "Práce – Chytrá domácnost a konfigurace",
+    "unit": "ks"
+  },
+  {
+    "id": "155",
+    "name": "Konfigurace Wi‑Fi AP / IoT",
+    "description": "Nastavení SSID, hesel, kanálů",
+    "price": 380,
+    "category": "Práce – Chytrá domácnost a konfigurace",
+    "unit": "ks"
+  },
+  {
+    "id": "156",
+    "name": "Scény a automatizace – základ",
+    "description": "Nastavení 1–3 scén",
+    "price": 550,
+    "category": "Práce – Chytrá domácnost a konfigurace",
+    "unit": "set"
+  },
+  {
+    "id": "157",
+    "name": "Zarážení zemnících tyčí (1 ks)",
+    "description": "Zabíjení tyče + propojení",
+    "price": 260,
+    "category": "Práce – Uzemnění a hromosvod",
+    "unit": "ks"
+  },
+  {
+    "id": "158",
+    "name": "Pokládka FeZn pásku 30×4",
+    "description": "Kotvení, svorkování",
+    "price": 85,
+    "category": "Práce – Uzemnění a hromosvod",
+    "unit": "m"
+  },
+  {
+    "id": "159",
+    "name": "Měření uzemnění",
+    "description": "Měření přechodového odporu",
+    "price": 420,
+    "category": "Práce – Uzemnění a hromosvod",
+    "unit": "bod"
+  },
+  {
+    "id": "160",
+    "name": "Kabelový žlab 100 mm perforovaný",
+    "description": "Pocínovaný ocel. žlab – 2 m (cena za 1 m)",
+    "price": 135,
+    "category": "Materiál – Žlaby a rošty",
+    "unit": "m"
+  },
+  {
+    "id": "161",
+    "name": "Kabelový žlab 200 mm perforovaný",
+    "description": "Pocínovaný ocel. žlab – 2 m (cena za 1 m)",
+    "price": 185,
+    "category": "Materiál – Žlaby a rošty",
+    "unit": "m"
+  },
+  {
+    "id": "162",
+    "name": "Kabelový žlab 300 mm perforovaný",
+    "description": "Pocínovaný ocel. žlab – 2 m (cena za 1 m)",
+    "price": 245,
+    "category": "Materiál – Žlaby a rošty",
+    "unit": "m"
+  },
+  {
+    "id": "163",
+    "name": "Konzola/úchyt žlabu",
+    "description": "Konzola pro žlab, stěna/strop",
+    "price": 65,
+    "category": "Materiál – Žlaby a rošty",
+    "unit": "ks"
+  },
+  {
+    "id": "164",
+    "name": "Montáž kabelového žlabu 100 mm",
+    "description": "Kotvení, spojování, vyrovnání",
+    "price": 85,
+    "category": "Práce – Žlaby a rošty",
+    "unit": "m"
+  },
+  {
+    "id": "165",
+    "name": "Montáž kabelového žlabu 200 mm",
+    "description": "Kotvení, spojování, vyrovnání",
+    "price": 115,
+    "category": "Práce – Žlaby a rošty",
+    "unit": "m"
+  },
+  {
+    "id": "166",
+    "name": "Montáž kabelového žlabu 300 mm",
+    "description": "Kotvení, spojování, vyrovnání",
+    "price": 145,
+    "category": "Práce – Žlaby a rošty",
+    "unit": "m"
+  },
+  {
+    "id": "167",
+    "name": "Instalace wallboxu – příprava",
+    "description": "Konzultace, návrh jištění a přívodu",
+    "price": 980,
+    "category": "Práce – Speciální instalace",
+    "unit": "zakázka"
+  },
+  {
+    "id": "168",
+    "name": "Instalace wallboxu – montáž",
+    "description": "Uchycení, přívod, zkoušky (bez materiálu)",
+    "price": 3900,
+    "category": "Práce – Speciální instalace",
+    "unit": "ks"
+  },
+  {
+    "id": "169",
+    "name": "Práce ve výšce nad 3 m – příplatek",
+    "description": "Zvýšené riziko, lešení/žebřík",
+    "price": 120,
+    "category": "Ostatní – Příplatky a sazby",
+    "unit": "hod"
+  },
+  {
+    "id": "170",
+    "name": "Práce mimo pracovní dobu – příplatek",
+    "description": "Večery/víkendy/svátky",
+    "price": 180,
+    "category": "Ostatní – Příplatky a sazby",
+    "unit": "hod"
+  },
+  {
+    "id": "171",
+    "name": "Doprava osobní/lehké N1",
+    "description": "V rámci města",
+    "price": 18,
+    "category": "Ostatní – Příplatky a sazby",
+    "unit": "km"
+  },
+  {
+    "id": "172",
+    "name": "Dovoz materiálu",
+    "description": "Osobní odběr a dovoz na stavbu",
+    "price": 290,
+    "category": "Ostatní – Příplatky a sazby",
+    "unit": "zakázka"
+  },
+  {
+    "id": "173",
+    "name": "Úklid a likvidace odpadu",
+    "description": "Odvoz a likvidace elektroodpadu",
+    "price": 240,
+    "category": "Ostatní – Příplatky a sazby",
+    "unit": "zakázka"
+  },
+  {
+    "id": "174",
+    "name": "Hodinová sazba elektrikář",
+    "description": "Běžné práce mimo položky",
+    "price": 690,
+    "category": "Ostatní – Příplatky a sazby",
+    "unit": "hod"
+  },
+  {
+    "id": "175",
+    "name": "Hodinová sazba pomocný technik",
+    "description": "Pomocné/dělnické práce",
+    "price": 450,
+    "category": "Ostatní – Příplatky a sazby",
+    "unit": "hod"
+  },
+  {
+    "id": "176",
+    "name": "Tahání svazku 2 kabelů v liště",
+    "description": "Současné zatažení svazku do lišty",
+    "price": 27,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "177",
+    "name": "Tahání svazku 3 kabelů v liště",
+    "description": "Současné zatažení svazku do lišty",
+    "price": 33,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "178",
+    "name": "Tahání svazku 4 kabelů v liště",
+    "description": "Současné zatažení svazku do lišty",
+    "price": 39,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "179",
+    "name": "Tahání svazku 5 kabelů v liště",
+    "description": "Současné zatažení svazku do lišty",
+    "price": 45,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "180",
+    "name": "Tahání svazku 6 kabelů v liště",
+    "description": "Současné zatažení svazku do lišty",
+    "price": 51,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "181",
+    "name": "Tahání svazku 7 kabelů v liště",
+    "description": "Současné zatažení svazku do lišty",
+    "price": 57,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "182",
+    "name": "Tahání svazku 8 kabelů v liště",
+    "description": "Současné zatažení svazku do lišty",
+    "price": 63,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "m"
+  },
+  {
+    "id": "183",
+    "name": "Jistič B10 3P",
+    "description": "MCB B 10 A, 3-pólový",
+    "price": 360,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "184",
+    "name": "Jistič B16 3P",
+    "description": "MCB B 16 A, 3-pólový",
+    "price": 360,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "185",
+    "name": "Jistič B20 3P",
+    "description": "MCB B 20 A, 3-pólový",
+    "price": 400,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "186",
+    "name": "Jistič B25 3P",
+    "description": "MCB B 25 A, 3-pólový",
+    "price": 400,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "187",
+    "name": "Jistič B32 3P",
+    "description": "MCB B 32 A, 3-pólový",
+    "price": 440,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "188",
+    "name": "Jistič B40 3P",
+    "description": "MCB B 40 A, 3-pólový",
+    "price": 480,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "189",
+    "name": "Jistič B50 3P",
+    "description": "MCB B 50 A, 3-pólový",
+    "price": 520,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "190",
+    "name": "Jistič B63 3P",
+    "description": "MCB B 63 A, 3-pólový",
+    "price": 560,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "191",
+    "name": "Jistič C10 3P",
+    "description": "MCB C 10 A, 3-pólový",
+    "price": 400,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "192",
+    "name": "Jistič C16 3P",
+    "description": "MCB C 16 A, 3-pólový",
+    "price": 400,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "193",
+    "name": "Jistič C20 3P",
+    "description": "MCB C 20 A, 3-pólový",
+    "price": 440,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "194",
+    "name": "Jistič C25 3P",
+    "description": "MCB C 25 A, 3-pólový",
+    "price": 440,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "195",
+    "name": "Jistič C32 3P",
+    "description": "MCB C 32 A, 3-pólový",
+    "price": 480,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "196",
+    "name": "Jistič C40 3P",
+    "description": "MCB C 40 A, 3-pólový",
+    "price": 520,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "197",
+    "name": "Jistič C50 3P",
+    "description": "MCB C 50 A, 3-pólový",
+    "price": 560,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "198",
+    "name": "Jistič C63 3P",
+    "description": "MCB C 63 A, 3-pólový",
+    "price": 600,
+    "category": "Materiál – Rozvaděče a jištění",
+    "unit": "ks"
+  },
+  {
+    "id": "199",
+    "name": "Časový spínač schodišťový",
+    "description": "DIN modul/instalační prvek",
+    "price": 320,
+    "category": "Materiál – Spínací a ovládací prvky",
+    "unit": "ks"
+  },
+  {
+    "id": "200",
+    "name": "Astro spínač",
+    "description": "DIN modul/instalační prvek",
+    "price": 1290,
+    "category": "Materiál – Spínací a ovládací prvky",
+    "unit": "ks"
+  },
+  {
+    "id": "201",
+    "name": "Stahovací relé impulsní",
+    "description": "DIN modul/instalační prvek",
+    "price": 220,
+    "category": "Materiál – Spínací a ovládací prvky",
+    "unit": "ks"
+  },
+  {
+    "id": "202",
+    "name": "Stýkač 25 A AC3",
+    "description": "DIN modul/instalační prvek",
+    "price": 420,
+    "category": "Materiál – Spínací a ovládací prvky",
+    "unit": "ks"
+  },
+  {
+    "id": "203",
+    "name": "Termostat prostorový",
+    "description": "DIN modul/instalační prvek",
+    "price": 590,
+    "category": "Materiál – Spínací a ovládací prvky",
+    "unit": "ks"
+  },
+  {
+    "id": "204",
+    "name": "19\" nástěnný rozvaděč 12U",
+    "description": "Skříň s prosklenými dveřmi",
+    "price": 1990,
+    "category": "Materiál – Datové rozvaděče a prvky",
+    "unit": "ks"
+  },
+  {
+    "id": "205",
+    "name": "19\" nástěnný rozvaděč 18U",
+    "description": "Skříň s prosklenými dveřmi",
+    "price": 2490,
+    "category": "Materiál – Datové rozvaděče a prvky",
+    "unit": "ks"
+  },
+  {
+    "id": "206",
+    "name": "19\" nástěnný rozvaděč 22U",
+    "description": "Skříň s prosklenými dveřmi",
+    "price": 2990,
+    "category": "Materiál – Datové rozvaděče a prvky",
+    "unit": "ks"
+  },
+  {
+    "id": "207",
+    "name": "Patch panel 24×RJ45 Cat6",
+    "description": "Panel do 19\" rozvaděče",
+    "price": 690,
+    "category": "Materiál – Datové rozvaděče a prvky",
+    "unit": "ks"
+  },
+  {
+    "id": "208",
+    "name": "Patch panel 48×RJ45 Cat6",
+    "description": "Panel do 19\" rozvaděče",
+    "price": 1090,
+    "category": "Materiál – Datové rozvaděče a prvky",
+    "unit": "ks"
+  },
+  {
+    "id": "209",
+    "name": "Organizér kabelů 1U",
+    "description": "Horizontální organizér",
+    "price": 190,
+    "category": "Materiál – Datové rozvaděče a prvky",
+    "unit": "ks"
+  },
+  {
+    "id": "210",
+    "name": "Police pevná 1U",
+    "description": "19\" police do rozvaděče",
+    "price": 290,
+    "category": "Materiál – Datové rozvaděče a prvky",
+    "unit": "ks"
+  },
+  {
+    "id": "211",
+    "name": "Výměna svítidla za stávající",
+    "description": "Demontáž, montáž, zkouška",
+    "price": 150,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "212",
+    "name": "Přesun vývodu světla",
+    "description": "Demontáž, montáž, zkouška",
+    "price": 220,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  },
+  {
+    "id": "213",
+    "name": "Montáž čidla soumraku",
+    "description": "Demontáž, montáž, zkouška",
+    "price": 260,
+    "category": "Práce – Montáže a kabeláž",
+    "unit": "ks"
+  }
+]
