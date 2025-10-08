@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import type { PriceItem, Quote, QuoteItem } from "../types";
 import { priceItemsAPI, quotesAPI, customersAPI } from "../api/database";
 import CustomerSelector from "./CustomerSelector";
@@ -6,6 +7,7 @@ import { generatePDF } from "../utils/pdfGenerator";
 import { printQuote } from "../utils/quoteRenderer";
 
 const QuoteCreator = () => {
+  const navigate = useNavigate();
   const [priceItems, setPriceItems] = useState<PriceItem[]>([]);
   const [searchTerm, setSearchTerm] = useState<string>("");
   const [quote, setQuote] = useState({
@@ -82,6 +84,20 @@ const QuoteCreator = () => {
     }
   };
 
+  const cancelEditing = () => {
+    const confirmed = window.confirm(
+      "Opravdu chcete zrušit editaci nabídky? Všechny neuložené změny budou ztraceny."
+    );
+    if (confirmed) {
+      // Odstranit localStorage pokud existuje
+      localStorage.removeItem("editingQuote");
+      // Spustit event pro aktualizaci navigace
+      window.dispatchEvent(new Event("editingQuoteChanged"));
+      // Přesměrovat na seznam nabídek
+      navigate("/");
+    }
+  };
+
   useEffect(() => {
     const loadData = async () => {
       try {
@@ -124,6 +140,8 @@ const QuoteCreator = () => {
       });
       setQuoteItems(quoteData.items);
       localStorage.removeItem("editingQuote");
+      // Spustit event pro aktualizaci navigace
+      window.dispatchEvent(new Event("editingQuoteChanged"));
     }
 
     // Zkontrolovat šablonu pro novou nabídku
@@ -269,6 +287,9 @@ const QuoteCreator = () => {
         savedQuote = await quotesAPI.add(quoteData);
         alert("Nabídka byla úspěšně uložena!");
         setEditingQuoteId(savedQuote.id);
+        // Po uložení nové nabídky se přechází do editačního režimu
+        // Spustit event pro aktualizaci navigace
+        window.dispatchEvent(new Event("editingQuoteChanged"));
       }
 
       return savedQuote;
@@ -291,33 +312,6 @@ const QuoteCreator = () => {
     if (savedQuote) {
       await generatePDF(savedQuote);
     }
-  };
-
-  const printOnly = async () => {
-    if (!quote.title || !quote.customerName || quoteItems.length === 0) {
-      alert(
-        "Vyplňte prosím všechna povinná pole a přidejte alespoň jednu položku."
-      );
-      return;
-    }
-
-    const quoteData: Quote = {
-      id: editingQuoteId || "temp",
-      quoteNumber: quote.quoteNumber,
-      title: quote.title,
-      customerName: quote.customerName,
-      customerAddress: quote.customerAddress,
-      customerPhone: quote.customerPhone,
-      customerEmail: quote.customerEmail,
-      customerIco: quote.customerIco,
-      customerDic: quote.customerDic,
-      items: quoteItems,
-      totalAmount: getTotalAmount(),
-      createdAt: new Date().toISOString(),
-      validUntil: quote.validUntil || undefined,
-    };
-
-    await printQuote(quoteData);
   };
 
   // Print functionality moved to utils/quoteRenderer.ts
@@ -354,7 +348,7 @@ const QuoteCreator = () => {
 
   return (
     <div className="quote-creator">
-      <h2>Vytvoření nové nabídky</h2>
+      <h2>{editingQuoteId ? "Editace nabídky" : "Vytvoření nové nabídky"}</h2>
 
       <div className="quote-form">
         <div className="form-section">
@@ -1035,16 +1029,18 @@ const QuoteCreator = () => {
               onClick={saveAndDownloadPDF}
               title="Uložit nabídku a stáhnout jako PDF"
             >
-              <i className="fas fa-file-pdf"></i> Stáhnout PDF
+              <i className="fas fa-file-pdf"></i>Uložit a stáhnout PDF
             </button>
 
-            <button
-              className="btn btn-secondary"
-              onClick={printOnly}
-              title="Pouze vytisknout (bez ukládání)"
-            >
-              <i className="fas fa-print"></i> Pouze tisk
-            </button>
+            {editingQuoteId && (
+              <button
+                className="btn btn-warning"
+                onClick={cancelEditing}
+                title="Zrušit editaci a vrátit se na seznam nabídek"
+              >
+                <i className="fas fa-times-circle"></i> Zrušit editaci
+              </button>
+            )}
           </div>
         </div>
       </div>

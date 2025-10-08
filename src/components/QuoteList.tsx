@@ -65,7 +65,9 @@ const QuoteList = () => {
   const editQuote = (quote: Quote) => {
     // Uložit nabídku pro editaci
     localStorage.setItem("editingQuote", JSON.stringify(quote));
-    navigate("/create-quote");
+    // Spustit event pro aktualizaci navigace
+    window.dispatchEvent(new Event("editingQuoteChanged"));
+    navigate(`/edit-quote/${quote.id}`);
   };
 
   const duplicateQuote = async (quote: Quote) => {

@@ -42,12 +42,7 @@ const CustomerSelector = ({
         aria-label="Výběr zákazníka"
         title="Výběr zákazníka"
       >
-        <option value="">
-          {" "}
-          Zákazník: Petr Mohelník Adresa: Čeladná 2 Telefon: 123 E-mail:
-          vdasv@vdsa.cz IČO zákazníka: (prázdné) DIČ zákazníka: (prázdné)
-          zákazníka
-        </option>
+        <option value="">Vyberte zákazníka</option>
         {customers.map((customer) => (
           <option key={customer.id} value={customer.id}>
             {customer.name}

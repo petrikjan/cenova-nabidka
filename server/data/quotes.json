@@ -1,9 +1,11 @@
 [
   {
-    "quoteNumber": "2025-000",
-    "title": "Natažení UTP",
+    "quoteNumber": "2025-005",
+    "title": "Natažení UTP kabelu",
     "customerName": "Pavel Mohelník",
     "customerAddress": "Čeladná 123",
+    "customerPhone": "",
+    "customerEmail": "",
     "customerIco": "",
     "customerDic": "",
     "items": [
@@ -58,9 +60,7 @@
     ],
     "totalAmount": 1695,
     "id": "1759869162888",
-    "createdAt": "2025-10-07T20:32:42.888Z",
-    "customerPhone": "",
-    "customerEmail": ""
+    "createdAt": "2025-10-07T20:32:42.888Z"
   },
   {
     "quoteNumber": "2025-001",
