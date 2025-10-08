@@ -1,12 +1,5 @@
 [
   {
-    "name": "vfsd",
-    "address": "vsdf",
-    "phone": "",
-    "email": "",
-    "id": "1759868118823"
-  },
-  {
     "name": "Pavel Mohelník",
     "address": "Čeladná 123",
     "phone": "",
@@ -19,5 +12,14 @@
     "phone": "123",
     "email": "vdasv@vdsa.cz",
     "id": "1759869198639"
+  },
+  {
+    "name": "Firma s.r.o.",
+    "address": "Praha \nKarlín 5",
+    "phone": "4235234523",
+    "email": "vfds@dsa.cz",
+    "ico": "789798798",
+    "dic": "CZ5767980",
+    "id": "1759882157762"
   }
 ]

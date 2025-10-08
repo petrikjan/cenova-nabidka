@@ -18,9 +18,14 @@ export interface QuoteItem {
 
 export interface Quote {
     id: string;
+    quoteNumber: string;
     title: string;
     customerName: string;
     customerAddress?: string;
+    customerPhone?: string;
+    customerEmail?: string;
+    customerIco?: string;
+    customerDic?: string;
     items: QuoteItem[];
     totalAmount: number;
     createdAt: string;
@@ -49,4 +54,6 @@ export interface Customer {
     address: string;
     phone?: string;
     email?: string;
+    ico?: string;
+    dic?: string;
 }

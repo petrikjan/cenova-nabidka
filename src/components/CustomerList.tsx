@@ -4,15 +4,39 @@ import { customersAPI } from "../api/database";
 
 const CustomerList = () => {
   const [customers, setCustomers] = useState<Customer[]>([]);
-  const [viewMode, setViewMode] = useState<"cards" | "list">("list");
+
+  // View toggle - výchozí nastavení podle velikosti obrazovky nebo uložené preference
+  const [viewMode, setViewMode] = useState<"cards" | "list">("cards");
+
   const [showAddForm, setShowAddForm] = useState(false);
   const [editingCustomer, setEditingCustomer] = useState<Customer | null>(null);
-  const [newCustomer, setNewCustomer] = useState<Omit<Customer, "id">>({
+  const [newCustomer, setNewCustomer] = useState({
     name: "",
     address: "",
     phone: "",
     email: "",
+    ico: "",
+    dic: "",
   });
+
+  // Detekce změny velikosti obrazovky
+  useEffect(() => {
+    const handleResize = () => {
+      const mobile = window.innerWidth <= 1024;
+      setViewMode(mobile ? "cards" : "list");
+    };
+
+    // Spusť při prvním načtení
+    handleResize();
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
+  // Funkce pro změnu view mode (bez ukládání preference)
+  const handleViewModeChange = (mode: "cards" | "list") => {
+    setViewMode(mode);
+  };
 
   useEffect(() => {
     const loadCustomers = async () => {
@@ -38,6 +62,8 @@ const CustomerList = () => {
           address: "",
           phone: "",
           email: "",
+          ico: "",
+          dic: "",
         });
         setShowAddForm(false);
       } catch (error) {
@@ -48,12 +74,17 @@ const CustomerList = () => {
   };
 
   const handleDeleteCustomer = async (id: string) => {
-    try {
-      await customersAPI.delete(id);
-      setCustomers(customers.filter((customer) => customer.id !== id));
-    } catch (error) {
-      console.error("Error deleting customer:", error);
-      alert("Chyba při mazání zákazníka");
+    const customer = customers.find((customer) => customer.id === id);
+    if (!customer) return;
+
+    if (window.confirm(`Opravdu chcete smazat zákazníka "${customer.name}"?`)) {
+      try {
+        await customersAPI.delete(id);
+        setCustomers(customers.filter((customer) => customer.id !== id));
+      } catch (error) {
+        console.error("Error deleting customer:", error);
+        alert("Chyba při mazání zákazníka");
+      }
     }
   };
 
@@ -98,7 +129,7 @@ const CustomerList = () => {
               className={`btn ${
                 viewMode === "cards" ? "btn-primary" : "btn-secondary"
               }`}
-              onClick={() => setViewMode("cards")}
+              onClick={() => handleViewModeChange("cards")}
               title="Zobrazit jako karty"
             >
               <i className="fas fa-th-large"></i>
@@ -107,7 +138,7 @@ const CustomerList = () => {
               className={`btn ${
                 viewMode === "list" ? "btn-primary" : "btn-secondary"
               }`}
-              onClick={() => setViewMode("list")}
+              onClick={() => handleViewModeChange("list")}
               title="Zobrazit jako seznam"
             >
               <i className="fas fa-list"></i>
@@ -168,6 +199,28 @@ const CustomerList = () => {
                 value={newCustomer.email}
                 onChange={(e) =>
                   setNewCustomer({ ...newCustomer, email: e.target.value })
+                }
+              />
+            </div>
+          </div>
+          <div className="form-row">
+            <div className="form-group">
+              <input
+                type="text"
+                placeholder="IČO"
+                value={newCustomer.ico}
+                onChange={(e) =>
+                  setNewCustomer({ ...newCustomer, ico: e.target.value })
+                }
+              />
+            </div>
+            <div className="form-group">
+              <input
+                type="text"
+                placeholder="DIČ"
+                value={newCustomer.dic}
+                onChange={(e) =>
+                  setNewCustomer({ ...newCustomer, dic: e.target.value })
                 }
               />
             </div>
@@ -236,6 +289,34 @@ const CustomerList = () => {
               />
             </div>
           </div>
+          <div className="form-row">
+            <div className="form-group">
+              <input
+                type="text"
+                placeholder="IČO"
+                value={editingCustomer.ico || ""}
+                onChange={(e) =>
+                  setEditingCustomer({
+                    ...editingCustomer,
+                    ico: e.target.value,
+                  })
+                }
+              />
+            </div>
+            <div className="form-group">
+              <input
+                type="text"
+                placeholder="DIČ"
+                value={editingCustomer.dic || ""}
+                onChange={(e) =>
+                  setEditingCustomer({
+                    ...editingCustomer,
+                    dic: e.target.value,
+                  })
+                }
+              />
+            </div>
+          </div>
           <div className="form-actions">
             <button className="btn btn-success" onClick={handleUpdateCustomer}>
               Uložit změny
@@ -272,6 +353,18 @@ const CustomerList = () => {
                     {customer.email}
                   </div>
                 )}
+                {customer.ico && (
+                  <div className="customer-info">
+                    <i className="fas fa-id-card"></i>
+                    IČO: {customer.ico}
+                  </div>
+                )}
+                {customer.dic && (
+                  <div className="customer-info">
+                    <i className="fas fa-id-badge"></i>
+                    DIČ: {customer.dic}
+                  </div>
+                )}
                 <div className="actions">
                   <button
                     className="btn btn-icon"
@@ -301,6 +394,8 @@ const CustomerList = () => {
                   <th>Adresa</th>
                   <th>Telefón</th>
                   <th>E-mail</th>
+                  <th>IČO</th>
+                  <th>DIČ</th>
                   <th>Akce</th>
                 </tr>
               </thead>
@@ -313,6 +408,8 @@ const CustomerList = () => {
                     <td>{customer.address}</td>
                     <td>{customer.phone || "-"}</td>
                     <td>{customer.email || "-"}</td>
+                    <td>{customer.ico || "-"}</td>
+                    <td>{customer.dic || "-"}</td>
                     <td>
                       <div className="table-actions">
                         <button

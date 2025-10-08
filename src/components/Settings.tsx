@@ -18,15 +18,7 @@ const Settings = () => {
     const loadSettings = async () => {
       try {
         const savedSettings = await settingsAPI.get();
-        // Mapovat z CompanySettings na ExtendedCompanySettings
-        setSettings({
-          name: savedSettings.companyName || "",
-          address: savedSettings.companyAddress || "",
-          phone: savedSettings.companyPhone || "",
-          email: savedSettings.companyEmail || "",
-          ico: "",
-          dic: "",
-        });
+        setSettings(savedSettings);
       } catch (error) {
         console.error("Error loading settings:", error);
       }
@@ -37,14 +29,7 @@ const Settings = () => {
 
   const handleSave = async () => {
     try {
-      // Mapovat z ExtendedCompanySettings na CompanySettings
-      const companySettings = {
-        companyName: settings.name,
-        companyAddress: settings.address,
-        companyPhone: settings.phone,
-        companyEmail: settings.email,
-      };
-      await settingsAPI.save(companySettings);
+      await settingsAPI.save(settings);
       setIsEditing(false);
     } catch (error) {
       console.error("Error saving settings:", error);
@@ -52,17 +37,19 @@ const Settings = () => {
     }
   };
   const handleReset = () => {
-    const emptySettings: ExtendedCompanySettings = {
-      name: "",
-      address: "",
-      phone: "",
-      email: "",
-      ico: "",
-      dic: "",
-    };
-    setSettings(emptySettings);
-    localStorage.removeItem("companySettings");
-    alert("Nastavení bylo resetováno!");
+    if (window.confirm("Opravdu chcete resetovat všechna nastavení firmy?")) {
+      const emptySettings: ExtendedCompanySettings = {
+        name: "",
+        address: "",
+        phone: "",
+        email: "",
+        ico: "",
+        dic: "",
+      };
+      setSettings(emptySettings);
+      localStorage.removeItem("companySettings");
+      alert("Nastavení bylo resetováno!");
+    }
   };
 
   return (
@@ -195,8 +182,8 @@ const Settings = () => {
                 {settings.email && <span>E-mail: {settings.email}</span>}
               </div>
               <div className="business-info">
-                {settings.ico && <span>IČO: {settings.ico}</span>}
-                {settings.dic && <span>DIČ: {settings.dic}</span>}
+                <span>IČO: {settings.ico || "—"}</span>
+                <span>DIČ: {settings.dic || "—"}</span>
               </div>
             </div>
           </div>

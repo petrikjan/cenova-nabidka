@@ -1,8 +1,11 @@
 [
   {
+    "quoteNumber": "2025-000",
     "title": "Natažení UTP",
     "customerName": "Pavel Mohelník",
     "customerAddress": "Čeladná 123",
+    "customerIco": "",
+    "customerDic": "",
     "items": [
       {
         "priceItemId": "14",
@@ -55,12 +58,17 @@
     ],
     "totalAmount": 1695,
     "id": "1759869162888",
-    "createdAt": "2025-10-07T20:32:42.888Z"
+    "createdAt": "2025-10-07T20:32:42.888Z",
+    "customerPhone": "",
+    "customerEmail": ""
   },
   {
+    "quoteNumber": "2025-001",
     "title": "Rozvaděč",
     "customerName": "Petr Mohelník",
     "customerAddress": "Čeladná 2",
+    "customerIco": "",
+    "customerDic": "",
     "items": [
       {
         "priceItemId": "93",
@@ -89,6 +97,71 @@
     ],
     "totalAmount": 3670,
     "id": "1759869251685",
-    "createdAt": "2025-10-07T20:34:11.685Z"
+    "createdAt": "2025-10-07T20:34:11.685Z",
+    "customerPhone": "123",
+    "customerEmail": "vdasv@vdsa.cz"
+  },
+  {
+    "quoteNumber": "2025-003",
+    "title": "Nabidka pro firmu",
+    "customerName": "Firma s.r.o.",
+    "customerAddress": "Praha \nKarlín 5",
+    "customerPhone": "4235234523",
+    "customerEmail": "vfds@dsa.cz",
+    "customerIco": "789798798",
+    "customerDic": "CZ5767980",
+    "items": [
+      {
+        "priceItemId": "2",
+        "customName": "CYKY-J 3x2.5",
+        "description": "Instalační kabel 3x2.5 Cu, PVC – pevná instalace",
+        "quantity": 1,
+        "unitPrice": 29,
+        "totalPrice": 29
+      },
+      {
+        "priceItemId": "4",
+        "customName": "CYKY-J 5x2.5",
+        "description": "Instalační kabel 5x2.5 Cu, PVC – pevná instalace",
+        "quantity": 1,
+        "unitPrice": 49,
+        "totalPrice": 49
+      },
+      {
+        "priceItemId": "5",
+        "customName": "CYKY-J 5x4",
+        "description": "Instalační kabel 5x4 Cu, PVC – pevná instalace",
+        "quantity": 1,
+        "unitPrice": 95,
+        "totalPrice": 95
+      },
+      {
+        "priceItemId": "7",
+        "customName": "CYKY-J 4x10",
+        "description": "Instalační kabel 4x10 Cu, PVC – pevná instalace",
+        "quantity": 1,
+        "unitPrice": 170,
+        "totalPrice": 170
+      },
+      {
+        "priceItemId": "6",
+        "customName": "CYKY-J 5x6",
+        "description": "Instalační kabel 5x6 Cu, PVC – pevná instalace",
+        "quantity": 1,
+        "unitPrice": 135,
+        "totalPrice": 135
+      },
+      {
+        "priceItemId": "5",
+        "customName": "CYKY-J 5x4",
+        "description": "Instalační kabel 5x4 Cu, PVC – pevná instalace",
+        "quantity": 1,
+        "unitPrice": 95,
+        "totalPrice": 95
+      }
+    ],
+    "totalAmount": 573,
+    "id": "1759882157772",
+    "createdAt": "2025-10-08T00:09:17.772Z"
   }
 ]

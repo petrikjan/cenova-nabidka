@@ -1,13 +1,37 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import type { Quote } from "../types";
-import { quotesAPI, settingsAPI } from "../api/database";
+import { quotesAPI } from "../api/database";
+import { generatePDF } from "../utils/pdfGenerator";
+import { printQuote } from "../utils/quoteRenderer";
 
 const QuoteList = () => {
   const [quotes, setQuotes] = useState<Quote[]>([]);
-  const [viewMode, setViewMode] = useState<"cards" | "list">("list");
+
+  // View toggle - výchozí nastavení podle velikosti obrazovky nebo uložené preference
+  const [viewMode, setViewMode] = useState<"cards" | "list">("cards");
+
   const [searchTerm, setSearchTerm] = useState<string>("");
   const navigate = useNavigate();
+
+  // Detekce změny velikosti obrazovky
+  useEffect(() => {
+    const handleResize = () => {
+      const mobile = window.innerWidth <= 1024;
+      setViewMode(mobile ? "cards" : "list");
+    };
+
+    // Spusť při prvním načtení
+    handleResize();
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
+  // Funkce pro změnu view mode (bez ukládání preference)
+  const handleViewModeChange = (mode: "cards" | "list") => {
+    setViewMode(mode);
+  };
 
   useEffect(() => {
     const loadQuotes = async () => {
@@ -24,12 +48,17 @@ const QuoteList = () => {
   }, []);
 
   const deleteQuote = async (id: string) => {
-    try {
-      await quotesAPI.delete(id);
-      setQuotes(quotes.filter((quote) => quote.id !== id));
-    } catch (error) {
-      console.error("Error deleting quote:", error);
-      alert("Chyba při mazání nabídky");
+    const quote = quotes.find((quote) => quote.id === id);
+    if (!quote) return;
+
+    if (window.confirm(`Opravdu chcete smazat nabídku "${quote.title}"?`)) {
+      try {
+        await quotesAPI.delete(id);
+        setQuotes(quotes.filter((quote) => quote.id !== id));
+      } catch (error) {
+        console.error("Error deleting quote:", error);
+        alert("Chyba při mazání nabídky");
+      }
     }
   };
 
@@ -63,148 +92,15 @@ const QuoteList = () => {
 
   const regenerateQuote = async (quote: Quote) => {
     try {
-      const companySettings = await settingsAPI.get();
-      console.log("QuoteList: Company settings loaded:", companySettings);
-
-      const html = `
-<!DOCTYPE html>
-<html lang="cs">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cenová nabídka - ${quote.title}</title>
-    <style>
-        @page { size: A4; margin: 2cm; }
-        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
-        .header { text-align: center; margin-bottom: 30px; border-bottom: 2px solid #333; padding-bottom: 20px; }
-        .company-info h1 { margin: 0 0 10px 0; font-size: 1.8em; }
-        .company-info p { margin: 5px 0; color: #666; }
-        .contact-row, .business-row { display: flex; justify-content: center; gap: 30px; margin: 5px 0; }
-        .contact-row span, .business-row span { color: #666; font-size: 0.9em; }
-        .customer-info { margin-bottom: 30px; }
-        .quote-table { width: 100%; border-collapse: collapse; margin-bottom: 30px; }
-        .quote-table th, .quote-table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
-        .quote-table th { background-color: #f5f5f5; font-weight: bold; }
-        .quote-table .price { text-align: right; }
-        .total { font-size: 1.2em; font-weight: bold; text-align: right; margin-top: 20px; }
-        .footer { margin-top: 40px; text-align: center; font-size: 0.9em; color: #666; }
-        @media print { body { margin: 0; } }
-    </style>
-</head>
-<body>
-    <div class="header">
-        ${
-          companySettings && companySettings.companyName
-            ? `
-        <div class="company-info">
-            <h1>${companySettings.companyName}</h1>
-            ${
-              companySettings.companyAddress
-                ? `<p>${companySettings.companyAddress}</p>`
-                : ""
-            }
-            <div class="contact-row">
-                ${
-                  companySettings.companyPhone
-                    ? `<span>Tel: ${companySettings.companyPhone}</span>`
-                    : ""
-                }
-                ${
-                  companySettings.companyEmail
-                    ? `<span>E-mail: ${companySettings.companyEmail}</span>`
-                    : ""
-                }
-            </div>
-        </div>
-        <hr style="margin: 20px 0;">
-        `
-            : `
-        <div class="company-info">
-            <h1>Vaše firma</h1>
-            <p>Nastavte údaje firmy v sekci Nastavení</p>
-        </div>
-        <hr style="margin: 20px 0;">
-        `
-        }
-        <h1>CENOVÁ NABÍDKA</h1>
-        <h2>${quote.title}</h2>
-    </div>
-    
-    <div class="customer-info">
-        <p><strong>Zákazník:</strong> ${quote.customerName}</p>
-        ${
-          quote.customerAddress
-            ? `<p><strong>Adresa:</strong> ${quote.customerAddress}</p>`
-            : ""
-        }
-        <p><strong>Datum vytvoření:</strong> ${new Date(
-          quote.createdAt
-        ).toLocaleDateString("cs-CZ")}</p>
-        ${
-          quote.validUntil
-            ? `<p><strong>Platnost do:</strong> ${new Date(
-                quote.validUntil
-              ).toLocaleDateString("cs-CZ")}</p>`
-            : ""
-        }
-    </div>
-    
-    <table class="quote-table">
-        <thead>
-            <tr>
-                <th>Položka</th>
-                <th>Popis</th>
-                <th>Množství</th>
-                <th class="price">Jednotková cena</th>
-                <th class="price">Celková cena</th>
-            </tr>
-        </thead>
-        <tbody>
-            ${quote.items
-              .map(
-                (item) => `
-                <tr>
-                    <td>${item.customName}</td>
-                    <td>${item.description || ""}</td>
-                    <td>${item.quantity}</td>
-                    <td class="price">${item.unitPrice.toLocaleString(
-                      "cs-CZ"
-                    )} Kč</td>
-                    <td class="price">${item.totalPrice.toLocaleString(
-                      "cs-CZ"
-                    )} Kč</td>
-                </tr>
-            `
-              )
-              .join("")}
-        </tbody>
-    </table>
-    
-    <div class="total">
-        <p>CELKOVÁ CENA: ${quote.totalAmount.toLocaleString("cs-CZ")} Kč</p>
-    </div>
-    
-    <div class="footer">
-        <p>Tato nabídka byla vygenerována dne ${new Date().toLocaleDateString(
-          "cs-CZ"
-        )}</p>
-    </div>
-</body>
-</html>`;
-
-      const printWindow = window.open("", "_blank");
-      if (printWindow) {
-        printWindow.document.write(html);
-        printWindow.document.close();
-        printWindow.focus();
-        setTimeout(() => {
-          printWindow.print();
-        }, 250);
-      }
+      await printQuote(quote);
     } catch (error) {
-      console.error("Error regenerating quote:", error);
+      console.error("Error printing quote:", error);
       alert("Chyba při generování nabídky pro tisk");
     }
+  };
+
+  const saveToPDF = async (quote: Quote) => {
+    await generatePDF(quote);
   };
 
   // Filtrování nabídek podle vyhledávacího termínu
@@ -215,6 +111,8 @@ const QuoteList = () => {
     return (
       quote.title.toLowerCase().includes(searchLower) ||
       quote.customerName.toLowerCase().includes(searchLower) ||
+      (quote.quoteNumber &&
+        quote.quoteNumber.toLowerCase().includes(searchLower)) ||
       quote.items.some(
         (item) =>
           (item.customName &&
@@ -245,7 +143,7 @@ const QuoteList = () => {
               className={`btn ${
                 viewMode === "cards" ? "btn-primary" : "btn-secondary"
               }`}
-              onClick={() => setViewMode("cards")}
+              onClick={() => handleViewModeChange("cards")}
               title="Zobrazit jako karty"
             >
               <i className="fas fa-th-large"></i>
@@ -254,7 +152,7 @@ const QuoteList = () => {
               className={`btn ${
                 viewMode === "list" ? "btn-primary" : "btn-secondary"
               }`}
-              onClick={() => setViewMode("list")}
+              onClick={() => handleViewModeChange("list")}
               title="Zobrazit jako seznam"
             >
               <i className="fas fa-list"></i>
@@ -277,6 +175,9 @@ const QuoteList = () => {
               <div key={quote.id} className="quote-card">
                 <div className="quote-header">
                   <h3>{quote.title}</h3>
+                  {quote.quoteNumber && (
+                    <span className="quote-number">#{quote.quoteNumber}</span>
+                  )}
                 </div>
                 <div className="quote-actions-row">
                   <button
@@ -292,6 +193,13 @@ const QuoteList = () => {
                     title="Vytisknout nabídku"
                   >
                     <i className="fas fa-print text-secondary"></i>
+                  </button>
+                  <button
+                    className="btn btn-icon"
+                    onClick={() => saveToPDF(quote)}
+                    title="Uložit jako PDF"
+                  >
+                    <i className="fas fa-file-pdf text-danger"></i>
                   </button>
                   <button
                     className="btn btn-icon"
@@ -319,6 +227,11 @@ const QuoteList = () => {
                 </div>
 
                 <div className="quote-details">
+                  {quote.quoteNumber && (
+                    <p>
+                      <strong>Číslo nabídky:</strong> {quote.quoteNumber}
+                    </p>
+                  )}
                   <p>
                     <strong>Zákazník:</strong> {quote.customerName}
                   </p>
@@ -363,6 +276,7 @@ const QuoteList = () => {
               <table className="quotes-table">
                 <thead>
                   <tr>
+                    <th>Číslo</th>
                     <th>Název nabídky</th>
                     <th>Zákazník</th>
                     <th>Vytvořeno</th>
@@ -374,6 +288,11 @@ const QuoteList = () => {
                 <tbody>
                   {filteredQuotes.map((quote) => (
                     <tr key={quote.id}>
+                      <td>
+                        <span className="quote-number-table">
+                          {quote.quoteNumber || "-"}
+                        </span>
+                      </td>
                       <td>
                         <strong>{quote.title}</strong>
                         {quote.validUntil && (
@@ -408,6 +327,13 @@ const QuoteList = () => {
                             title="Vytisknout nabídku"
                           >
                             <i className="fas fa-print text-secondary"></i>
+                          </button>
+                          <button
+                            className="btn btn-icon"
+                            onClick={() => saveToPDF(quote)}
+                            title="Uložit jako PDF"
+                          >
+                            <i className="fas fa-file-pdf text-danger"></i>
                           </button>
                           <button
                             className="btn btn-icon"

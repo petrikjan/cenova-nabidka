@@ -1,4 +1,4 @@
-import type { PriceItem, Quote, Customer, CompanySettings } from '../types';
+import type { PriceItem, Quote, Customer, ExtendedCompanySettings } from '../types';
 
 const API_BASE = '/api';
 
@@ -222,7 +222,7 @@ export const customersAPI = {
 
 // Nastavení společnosti
 export const settingsAPI = {
-    get: async (): Promise<CompanySettings> => {
+    get: async (): Promise<ExtendedCompanySettings> => {
         try {
             const response = await fetch(`${API_BASE}/settings`);
             if (!response.ok) {
@@ -232,15 +232,17 @@ export const settingsAPI = {
         } catch (error) {
             console.error('Error fetching settings:', error);
             return {
-                companyName: '',
-                companyAddress: '',
-                companyPhone: '',
-                companyEmail: ''
+                name: '',
+                address: '',
+                phone: '',
+                email: '',
+                ico: '',
+                dic: ''
             };
         }
     },
 
-    save: async (settings: CompanySettings): Promise<void> => {
+    save: async (settings: ExtendedCompanySettings): Promise<void> => {
         try {
             await fetch(`${API_BASE}/settings`, {
                 method: 'POST',

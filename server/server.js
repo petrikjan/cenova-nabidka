@@ -4,7 +4,7 @@ const fs = require("fs-extra");
 const path = require("path");
 
 const app = express();
-const PORT = 3001;
+const PORT = 3454;
 const DATA_DIR = path.join(__dirname, "data");
 
 // Middleware
@@ -68,9 +68,15 @@ app.post("/api/price-items", async (req, res) => {
 // Quotes API
 app.get("/api/quotes", async (req, res) => {
   try {
+    console.log("Reading quotes from:", FILES.quotes);
     const data = await readJsonFile(FILES.quotes, []);
+    console.log(
+      "Quotes data loaded, count:",
+      Array.isArray(data) ? data.length : "not array"
+    );
     res.json(data);
   } catch (error) {
+    console.error("Quotes GET error:", error);
     res.status(500).json({ error: "Failed to read quotes" });
   }
 });
@@ -107,14 +113,34 @@ app.post("/api/customers", async (req, res) => {
 app.get("/api/settings", async (req, res) => {
   try {
     const defaultSettings = {
-      companyName: "",
-      companyAddress: "",
-      companyPhone: "",
-      companyEmail: "",
+      name: "",
+      address: "",
+      phone: "",
+      email: "",
+      ico: "",
+      dic: "",
     };
-    const data = await readJsonFile(FILES.settings, defaultSettings);
+    let data = await readJsonFile(FILES.settings, defaultSettings);
+
+    // Migration: convert old format to new format if needed
+    if (data.companyName && !data.name) {
+      console.log("Migrating settings from old format to new format...");
+      data = {
+        name: data.companyName || "",
+        address: data.companyAddress || "",
+        phone: data.companyPhone || "",
+        email: data.companyEmail || "",
+        ico: "",
+        dic: "",
+      };
+      // Save migrated data
+      await writeJsonFile(FILES.settings, data);
+      console.log("Migration completed and saved to file");
+    }
+
     res.json(data);
   } catch (error) {
+    console.error("Settings GET error:", error);
     res.status(500).json({ error: "Failed to read settings" });
   }
 });

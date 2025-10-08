@@ -1,6 +1,8 @@
 {
-  "companyName": "Kanos s.r.o.",
-  "companyAddress": "Novoveská 281/20",
-  "companyPhone": "+420 724 090 710",
-  "companyEmail": "petrik.tom@post.cz"
+  "name": "Kanos s.r.o.",
+  "address": "Novoveská 281/20",
+  "phone": "+420 724 090 710",
+  "email": "petrik.tom@post.cz",
+  "ico": "13644530",
+  "dic": "CZ13644530"
 }

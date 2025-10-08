@@ -1,9 +1,15 @@
-import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  NavLink,
+} from "react-router-dom";
 import PriceList from "./components/PriceList";
 import QuoteCreator from "./components/QuoteCreator";
 import QuoteList from "./components/QuoteList";
 import CustomerList from "./components/CustomerList";
 import Settings from "./components/Settings";
+const logo = "/Logo-Kanos.png";
 import "./App.css";
 
 function App() {
@@ -12,29 +18,62 @@ function App() {
       <div className="app">
         <nav className="nav">
           <div className="nav-brand">
-            <img src="/Logo-Kanos.png" alt="Kanos Logo" className="nav-logo" />
-            {/* <h1>Správa ceníku a nabídek</h1> */}
+            <img src={logo} alt="Kanos Logo" className="nav-logo" />
+            {/* <h1>Kanos</h1> */}
           </div>
           <div className="nav-links">
-            <Link to="/" className="nav-link">
-              Ceník
-            </Link>
-            <Link to="/quotes" className="nav-link">
-              Nabídky
-            </Link>
-            <Link to="/create-quote" className="nav-link">
-              Nová nabídka
-            </Link>
-            <Link to="/customers" className="nav-link">
-              Zákazníci
-            </Link>
-            <Link to="/settings" className="nav-link">
-              Nastavení
-            </Link>
+            <NavLink
+              to="/"
+              className={({ isActive }) =>
+                `nav-link ${isActive ? "active" : ""}`
+              }
+            >
+              <i className="fas fa-list-ul"></i>
+              <span>Ceník</span>
+            </NavLink>
+            <NavLink
+              to="/quotes"
+              className={({ isActive }) =>
+                `nav-link ${isActive ? "active" : ""}`
+              }
+            >
+              <i className="fas fa-file-invoice"></i>
+              <span>Nabídky</span>
+            </NavLink>
+            <NavLink
+              to="/create-quote"
+              className={({ isActive }) => {
+                const isQuoteActive =
+                  isActive ||
+                  window.location.pathname.startsWith("/edit-quote");
+                return `nav-link ${isQuoteActive ? "active" : ""}`;
+              }}
+            >
+              <i className="fas fa-plus"></i>
+              <span>Nová nabídka</span>
+            </NavLink>
+            <NavLink
+              to="/customers"
+              className={({ isActive }) =>
+                `nav-link ${isActive ? "active" : ""}`
+              }
+            >
+              <i className="fas fa-users"></i>
+              <span>Zákazníci</span>
+            </NavLink>
+            <NavLink
+              to="/settings"
+              className={({ isActive }) =>
+                `nav-link ${isActive ? "active" : ""}`
+              }
+            >
+              <i className="fas fa-cog"></i>
+              <span>Nastavení</span>
+            </NavLink>
           </div>
         </nav>
 
-        <main className="main">
+        <main className="main-content">
           <Routes>
             <Route path="/" element={<PriceList />} />
             <Route path="/quotes" element={<QuoteList />} />

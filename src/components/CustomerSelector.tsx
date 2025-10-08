@@ -42,7 +42,12 @@ const CustomerSelector = ({
         aria-label="Výběr zákazníka"
         title="Výběr zákazníka"
       >
-        <option value="">Vyberte zákazníka</option>
+        <option value="">
+          {" "}
+          Zákazník: Petr Mohelník Adresa: Čeladná 2 Telefon: 123 E-mail:
+          vdasv@vdsa.cz IČO zákazníka: (prázdné) DIČ zákazníka: (prázdné)
+          zákazníka
+        </option>
         {customers.map((customer) => (
           <option key={customer.id} value={customer.id}>
             {customer.name}
@@ -53,11 +58,42 @@ const CustomerSelector = ({
       {selectedCustomerName && (
         <div className="selected-customer-info">
           <strong>{selectedCustomerName}</strong>
-          {customers.find((c) => c.name === selectedCustomerName)?.address && (
-            <p>
-              {customers.find((c) => c.name === selectedCustomerName)?.address}
-            </p>
-          )}
+          {(() => {
+            const customer = customers.find(
+              (c) => c.name === selectedCustomerName
+            );
+            if (!customer) return null;
+
+            return (
+              <div className="customer-details">
+                {customer.address && (
+                  <p>
+                    <i className="fas fa-map-marker-alt"></i> {customer.address}
+                  </p>
+                )}
+                {customer.phone && (
+                  <p>
+                    <i className="fas fa-phone"></i> {customer.phone}
+                  </p>
+                )}
+                {customer.email && (
+                  <p>
+                    <i className="fas fa-envelope"></i> {customer.email}
+                  </p>
+                )}
+                {customer.ico && (
+                  <p>
+                    <i className="fas fa-building"></i> IČO: {customer.ico}
+                  </p>
+                )}
+                {customer.dic && (
+                  <p>
+                    <i className="fas fa-certificate"></i> DIČ: {customer.dic}
+                  </p>
+                )}
+              </div>
+            );
+          })()}
         </div>
       )}
     </div>

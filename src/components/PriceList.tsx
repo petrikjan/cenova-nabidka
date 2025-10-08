@@ -7,7 +7,13 @@ const PriceList = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>("Všechny");
   const [searchTerm, setSearchTerm] = useState<string>("");
   const [showAddForm, setShowAddForm] = useState(false);
-  const [viewMode, setViewMode] = useState<"cards" | "list">("list");
+
+  // Hook pro detekci velikosti obrazovky
+  // const [isMobile, setIsMobile] = useState(window.innerWidth <= 1024);
+
+  // View toggle - výchozí nastavení podle velikosti obrazovky nebo uložené preference
+  const [viewMode, setViewMode] = useState<"cards" | "list">("cards");
+
   const [currentPage, setCurrentPage] = useState(1);
   const [itemsPerPage, setItemsPerPage] = useState(10);
   const [newItem, setNewItem] = useState<Omit<PriceItem, "id">>({
@@ -22,6 +28,26 @@ const PriceList = () => {
   // Editace
   const [editingItem, setEditingItem] = useState<PriceItem | null>(null);
   const [showEditForm, setShowEditForm] = useState(false);
+
+  // Detekce změny velikosti obrazovky
+  useEffect(() => {
+    const handleResize = () => {
+      const mobile = window.innerWidth <= 1024;
+      // setIsMobile(mobile);
+      setViewMode(mobile ? "cards" : "list");
+    };
+
+    // Spusť při prvním načtení
+    handleResize();
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
+  // Funkce pro změnu view mode (bez ukládání preference)
+  const handleViewModeChange = (mode: "cards" | "list") => {
+    setViewMode(mode);
+  };
 
   useEffect(() => {
     const loadPriceItems = async () => {
@@ -99,12 +125,17 @@ const PriceList = () => {
   };
 
   const handleDeleteItem = async (id: string) => {
-    try {
-      await priceItemsAPI.delete(id);
-      setPriceItems(priceItems.filter((item) => item.id !== id));
-    } catch (error) {
-      console.error("Error deleting item:", error);
-      alert("Chyba při mazání položky");
+    const item = priceItems.find((item) => item.id === id);
+    if (!item) return;
+
+    if (window.confirm(`Opravdu chcete smazat položku "${item.name}"?`)) {
+      try {
+        await priceItemsAPI.delete(id);
+        setPriceItems(priceItems.filter((item) => item.id !== id));
+      } catch (error) {
+        console.error("Error deleting item:", error);
+        alert("Chyba při mazání položky");
+      }
     }
   };
 
@@ -155,7 +186,7 @@ const PriceList = () => {
               className={`btn ${
                 viewMode === "cards" ? "btn-primary" : "btn-secondary"
               }`}
-              onClick={() => setViewMode("cards")}
+              onClick={() => handleViewModeChange("cards")}
               title="Zobrazit jako karty"
             >
               <i className="fas fa-th-large"></i>
@@ -164,7 +195,7 @@ const PriceList = () => {
               className={`btn ${
                 viewMode === "list" ? "btn-primary" : "btn-secondary"
               }`}
-              onClick={() => setViewMode("list")}
+              onClick={() => handleViewModeChange("list")}
               title="Zobrazit jako seznam"
             >
               <i className="fas fa-list"></i>
@@ -451,7 +482,7 @@ const PriceList = () => {
                       <span className="category-badge">{item.category}</span>
                     </td>
                     <td>
-                      <div className="action-buttons">
+                      <div className="table-actions">
                         <button
                           className="btn btn-icon"
                           onClick={() => handleEditItem(item)}
